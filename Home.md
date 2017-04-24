@@ -12,6 +12,8 @@ http://www.vetlineindia.com/electrolytes.html#rehydral-poultry
 http://www.vetlineindia.com/electrolytes.html#rehydral-poultry
 http://agritech.tnau.ac.in/animal_husbandry/ani_chik_conventional.html
 
+http://www.archive.india.gov.in/citizen/agriculture/index.php?id=24
+
 வெப்பம் அதிகமுள்ள மதிய நேரத்தில் தீவனம் அளிக்காமல், காலை மற்றும் மாலை வேளைகளில் தீவனம் வழங்கலாம்.
 6AM,8-9,water,
 
